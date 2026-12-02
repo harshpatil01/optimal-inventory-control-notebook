@@ -1,98 +1,50 @@
-# Inventory Optimization with Linear Programming
+# Optimal Inventory Control with Linear Programming
 
-> **Context:** Coursework project from my M.Sc. Supply Chain Management at SRH University of Applied Sciences, Hamburg.
+> **Context:** Coursework project from my M.Sc. Supply Chain Management at SRH University of Applied Sciences, Hamburg (Operations Research, Nov–Dec 2024).
 
-A linear programming model that plans inventory for four products to minimise ordering and holding costs. The full project, notebook and results are in [`Optimal Inventory Control Using Linear Programming/`](Optimal%20Inventory%20Control%20Using%20Linear%20Programming/).
+A linear programming model that plans monthly order quantities for four products (Berry Juice, Mango Smoothie, Apple Cider, Orange Soda). It minimises ordering and holding costs while meeting demand and staying within storage capacity. Built in Python with `cvxpy`.
 
----
+**Interactive demo:** [optimal-inventory-control-studio.lovable.app](https://optimal-inventory-control-studio.lovable.app), an independent 2026 rebuild on synthetic data ([code](https://github.com/harshpatil01/optimal-inventory-control-studio)).
 
-## 🚀 Objectives
-- Combine **machine learning** with **operations research** techniques.
-- Solve real-world optimization and decision-making problems.
-- Showcase reproducible and modular project implementations.
+## The model
 
----
+For each product and month *t*:
 
-## 📂 Repository Structure
+- **Decision variables:** order quantity `x_t`, ending inventory `I_t`
+- **Objective:** minimise Σ (ordering cost × `x_t` + holding cost × `I_t`)
+- **Constraints:**
+  - inventory balance: `I_t = I_(t-1) + x_t − demand_t`
+  - storage capacity: `I_t ≤ capacity`
+  - non-negativity: `x_t, I_t ≥ 0`
+
+## What's in this repository
 
 ```plaintext
-├── data/                # Datasets used for the projects
-├── notebooks/           # Jupyter Notebooks for step-by-step explanations
-├── src/                 # Source code and implementations
-├── results/             # Results and visualizations
-├── README.md            # Overview of the repository
-└── requirements.txt     # Dependencies for the projects
+Optimal Inventory Control Using Linear Programming/
+├── Inventory_Dataset_Analysis.ipynb          # model, solving and charts
+├── Inventory.xlsx                            # input data (demand, capacity, initial stock)
+├── Optimal_Inventory_Control_Presentation.pptx
+├── README.md                                 # step-by-step project write-up
+└── Results/
+    ├── optimal_inventory_control_results.csv # month-by-month orders, inventory, cost
+    ├── <Product>_Demand_vs_Order.png
+    └── <Product>_Inventory_Levels.png
 ```
 
----
+## Tools
 
-## 📑 Projects Overview
+Python (`cvxpy`, `pandas`, `matplotlib`), Jupyter, Excel, PowerPoint.
 
-### 1. **Supply Chain Optimization**
-   - **Description**: Optimize the supply chain network using predictive demand forecasting and linear programming.
-   - **Techniques**: Linear programming, regression models, and time-series analysis.
+## How to run
 
-### 2. **Workforce Scheduling**
-   - **Description**: Automate workforce allocation to minimize costs and maximize efficiency.
-   - **Techniques**: Constraint satisfaction problems (CSPs), reinforcement learning, and genetic algorithms.
+```bash
+git clone https://github.com/harshpatil01/Inventory-Optimization-LP.git
+cd "Inventory-Optimization-LP/Optimal Inventory Control Using Linear Programming"
+pip install cvxpy pandas matplotlib openpyxl sympy jupyter
+jupyter notebook Inventory_Dataset_Analysis.ipynb
+```
 
-### 3. **Facility Location Planning**
-   - **Description**: Determine optimal locations for facilities using clustering and optimization techniques.
-   - **Techniques**: K-means clustering, integer programming, and heuristic methods.
-
-### 4. **Dynamic Pricing Strategies**
-   - **Description**: Develop dynamic pricing models to maximize revenue.
-   - **Techniques**: Machine learning models (e.g., XGBoost, Random Forests) and optimization.
-
----
-
-## 🔧 Installation
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/yourusername/operations_research_ml.git
-   cd operations_research_ml
-   ```
-
-2. Create a virtual environment and activate it:
-   ```bash
-   python -m venv env
-   source env/bin/activate   # For Linux/Mac
-   env\Scripts\activate     # For Windows
-   ```
-
-3. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. Launch Jupyter Notebook to explore the projects:
-   ```bash
-   jupyter notebook
-   ```
-
----
-
-## 🛠️ Tools & Libraries
-
-- **Programming Language**: Python
-- **Libraries**:
-  - Pandas, NumPy, and Scikit-learn for data processing and machine learning.
-  - PuLP and Gurobi for optimization.
-  - Matplotlib and Seaborn for visualization.
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! If you'd like to contribute, please:
-1. Fork the repository.
-2. Create a new branch.
-3. Submit a pull request with your changes.
-
----
-
-Thank you for visiting this repository! 🌟 Feel free to explore, use, and share the projects.
+Run all cells. Results are written to `optimal_inventory_control_results.csv`.
 
 ## License
 

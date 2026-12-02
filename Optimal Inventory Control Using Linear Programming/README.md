@@ -95,66 +95,11 @@ The project is implemented in Python, leveraging optimization libraries and data
 
 ## **How to Run the Project**
 
-1. **Clone the Repository**
-   ```bash
-   git clone https://github.com/your-username/optimal-inventory-control.git
-   cd optimal-inventory-control
-   ```
-
-2. **Install Dependencies**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. **Run the Analysis**
-   - Open the Jupyter Notebook:
-     ```bash
-     jupyter notebook inventory_control.ipynb
-     ```
-   - Run all cells to execute the analysis and generate results.
-
-4. **Export Results**
-   - After running the notebook, find the optimized results in `optimal_inventory_control_results.csv`.
-
-5. **View Presentation**
-   - Open `Updated_Optimal_Inventory_Control_Presentation.pptx` to see the summarized results and insights.
-
----
-
-## **Project Structure**
-```
-optimal-inventory-control/
-├── data/
-│   ├── Final_Inventory_Adjusted_Months.xlsx      # Processed dataset
-├── notebooks/
-│   ├── inventory_control.ipynb                  # Jupyter Notebook for analysis
-├── results/
-│   ├── optimal_inventory_control_results.csv    # Exported results
-├── presentation/
-│   ├── Updated_Optimal_Inventory_Control_Presentation.pptx  # Final presentation
-├── visuals/
-│   ├── [Product]_Demand_vs_Order.png            # Demand vs. Order chart for each product
-│   ├── [Product]_Inventory_Levels.png           # Inventory trend chart for each product
-├── requirements.txt                             # Required Python libraries
-└── README.md                                    # Project documentation
+```bash
+git clone https://github.com/harshpatil01/Inventory-Optimization-LP.git
+cd "Inventory-Optimization-LP/Optimal Inventory Control Using Linear Programming"
+pip install cvxpy pandas matplotlib openpyxl sympy jupyter
+jupyter notebook Inventory_Dataset_Analysis.ipynb
 ```
 
----
-
-## **Key Insights**
-1. **Cost Efficiency**:
-   - Reduced overall ordering and holding costs.
-   - Achieved a balance between inventory levels and demand fulfillment.
-
-2. **Operational Improvements**:
-   - Met demand requirements consistently across all products.
-   - Ensured smooth supply operations and avoided overstocking.
-
-3. **Scalability**:
-   - The optimization framework is adaptable for additional products and larger datasets.
-
----
-
-## **Acknowledgments**
-- **Dataset Source**: Kaggle Sales and Inventory Dataset ([link](https://www.kaggle.com/datasets/yukisim/sales-and-inventory-dataset/data))
-- **Libraries Used**: `cvxpy`, `matplotlib`, `pandas`, `pptx`
+Run all cells. The optimised results are saved to `optimal_inventory_control_results.csv`; charts and the CSV from the original run are in `Results/`, and the summary is in `Optimal_Inventory_Control_Presentation.pptx`.
