@@ -96,8 +96,8 @@ The project is implemented in Python, leveraging optimization libraries and data
 ## **How to Run the Project**
 
 ```bash
-git clone https://github.com/harshpatil01/Inventory-Optimization-LP.git
-cd "Inventory-Optimization-LP/Optimal Inventory Control Using Linear Programming"
+git clone https://github.com/harshpatil01/optimal-inventory-control-notebook.git
+cd "optimal-inventory-control-notebook/Optimal Inventory Control Using Linear Programming"
 pip install cvxpy pandas matplotlib openpyxl sympy jupyter
 jupyter notebook Inventory_Dataset_Analysis.ipynb
 ```

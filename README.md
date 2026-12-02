@@ -1,10 +1,10 @@
-# Optimal Inventory Control with Linear Programming
+# Optimal Inventory Control: coursework notebook
 
 > **Context:** Coursework project from my M.Sc. Supply Chain Management at SRH University of Applied Sciences, Hamburg (Operations Research, Nov–Dec 2024).
 
 A linear programming model that plans monthly order quantities for four products (Berry Juice, Mango Smoothie, Apple Cider, Orange Soda). It minimises ordering and holding costs while meeting demand and staying within storage capacity. Built in Python with `cvxpy`.
 
-**Interactive demo:** [optimal-inventory-control-studio.lovable.app](https://optimal-inventory-control-studio.lovable.app), an independent 2026 rebuild on synthetic data ([code](https://github.com/harshpatil01/optimal-inventory-control-studio)).
+**Interactive demo:** [optimal-inventory-control.lovable.app](https://optimal-inventory-control.lovable.app), an independent 2026 rebuild on synthetic data ([code](https://github.com/harshpatil01/optimal-inventory-control)).
 
 ## The model
 
@@ -38,8 +38,8 @@ Python (`cvxpy`, `pandas`, `matplotlib`), Jupyter, Excel, PowerPoint.
 ## How to run
 
 ```bash
-git clone https://github.com/harshpatil01/Inventory-Optimization-LP.git
-cd "Inventory-Optimization-LP/Optimal Inventory Control Using Linear Programming"
+git clone https://github.com/harshpatil01/optimal-inventory-control-notebook.git
+cd "optimal-inventory-control-notebook/Optimal Inventory Control Using Linear Programming"
 pip install cvxpy pandas matplotlib openpyxl sympy jupyter
 jupyter notebook Inventory_Dataset_Analysis.ipynb
 ```
