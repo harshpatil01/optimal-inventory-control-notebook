@@ -1,6 +1,6 @@
 # Optimal Inventory Control: coursework notebook
 
-> **Context:** Coursework project from my M.Sc. Supply Chain Management at SRH University of Applied Sciences, Hamburg (Operations Research, Nov–Dec 2024).
+> **Context:** Coursework project from my M.Sc. Supply Chain Management at SRH University of Applied Sciences (Operations Research, Nov–Dec 2024).
 
 A linear programming model that plans monthly order quantities for four products (Berry Juice, Mango Smoothie, Apple Cider, Orange Soda). It minimises ordering and holding costs while meeting demand and staying within storage capacity. Built in Python with `cvxpy`.
 
